@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T01:53:33.424Z",
+ "updatedAt": "2026-11-29T00:29:40.888Z",
  "english": {
   "source": "Apple Music · most played (US)",
   "items": [
@@ -9,15 +9,15 @@
     "artist": "Mariah Carey",
     "url": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803",
     "key": "all i want for christmas is you|mariah carey",
-    "prev": 2
+    "prev": 1
    },
    {
     "rank": 2,
-    "title": "Choosin' Texas",
-    "artist": "Ella Langley",
-    "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
-    "key": "choosin' texas|ella langley",
-    "prev": 1
+    "title": "Jingle Bell Rock",
+    "artist": "Bobby Helms",
+    "url": "https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132",
+    "key": "jingle bell rock|bobby helms",
+    "prev": 4
    },
    {
     "rank": 3,
@@ -25,31 +25,31 @@
     "artist": "Kelly Clarkson",
     "url": "https://music.apple.com/us/album/underneath-the-tree/720861443?i=720861445",
     "key": "underneath the tree|kelly clarkson",
-    "prev": 4
-   },
-   {
-    "rank": 4,
-    "title": "Jingle Bell Rock",
-    "artist": "Bobby Helms",
-    "url": "https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132",
-    "key": "jingle bell rock|bobby helms",
-    "prev": 5
-   },
-   {
-    "rank": 5,
-    "title": "Last Thing You Need",
-    "artist": "Morgan Wallen",
-    "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
-    "key": "last thing you need|morgan wallen",
     "prev": 3
    },
    {
-    "rank": 6,
+    "rank": 4,
+    "title": "Choosin' Texas",
+    "artist": "Ella Langley",
+    "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
+    "key": "choosin' texas|ella langley",
+    "prev": 2
+   },
+   {
+    "rank": 5,
     "title": "Sleigh Ride",
     "artist": "The Ronettes",
     "url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282",
     "key": "sleigh ride|the ronettes",
-    "prev": null
+    "prev": 6
+   },
+   {
+    "rank": 6,
+    "title": "Last Thing You Need",
+    "artist": "Morgan Wallen",
+    "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
+    "key": "last thing you need|morgan wallen",
+    "prev": 5
    },
    {
     "rank": 7,
@@ -57,15 +57,15 @@
     "artist": "Nat \"King\" Cole",
     "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
     "key": "the christmas song (merry christmas to you)|nat \"king\" cole",
-    "prev": null
+    "prev": 7
    },
    {
     "rank": 8,
-    "title": "BbY WOW",
-    "artist": "KAROL G, Judeline & rusowsky",
-    "url": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754",
-    "key": "bby wow|karol g, judeline & rusowsky",
-    "prev": 7
+    "title": "Let It Snow! Let It Snow! Let It Snow!",
+    "artist": "Dean Martin",
+    "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
+    "key": "let it snow! let it snow! let it snow!|dean martin",
+    "prev": null
    },
    {
     "rank": 9,
@@ -73,15 +73,15 @@
     "artist": "Morgan Wallen",
     "url": "https://music.apple.com/us/album/been-by-now/6792676858?i=6792676860",
     "key": "been by now|morgan wallen",
-    "prev": 8
+    "prev": 9
    },
    {
     "rank": 10,
-    "title": "Flower In A Hurricane [From GTAVI: Original Score]",
-    "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
-    "url": "https://music.apple.com/us/album/flower-in-a-hurricane-from-gtavi-original-score/6819802963?i=6819802968",
-    "key": "flower in a hurricane [from gtavi: original score]|justice, tame impala, sza & king gizzard & the lizard wizard",
-    "prev": 6
+    "title": "BbY WOW",
+    "artist": "KAROL G, Judeline & rusowsky",
+    "url": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754",
+    "key": "bby wow|karol g, judeline & rusowsky",
+    "prev": 8
    }
   ]
  },
