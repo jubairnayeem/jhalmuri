@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T00:29:40.888Z",
+ "updatedAt": "2026-11-29T23:59:50.559Z",
  "english": {
   "source": "Apple Music · most played (US)",
   "items": [
@@ -17,7 +17,7 @@
     "artist": "Bobby Helms",
     "url": "https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132",
     "key": "jingle bell rock|bobby helms",
-    "prev": 4
+    "prev": 2
    },
    {
     "rank": 3,
@@ -33,7 +33,7 @@
     "artist": "Ella Langley",
     "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
     "key": "choosin' texas|ella langley",
-    "prev": 2
+    "prev": 4
    },
    {
     "rank": 5,
@@ -41,18 +41,10 @@
     "artist": "The Ronettes",
     "url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282",
     "key": "sleigh ride|the ronettes",
-    "prev": 6
-   },
-   {
-    "rank": 6,
-    "title": "Last Thing You Need",
-    "artist": "Morgan Wallen",
-    "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
-    "key": "last thing you need|morgan wallen",
     "prev": 5
    },
    {
-    "rank": 7,
+    "rank": 6,
     "title": "The Christmas Song (Merry Christmas to You)",
     "artist": "Nat \"King\" Cole",
     "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
@@ -60,28 +52,36 @@
     "prev": 7
    },
    {
+    "rank": 7,
+    "title": "Last Thing You Need",
+    "artist": "Morgan Wallen",
+    "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
+    "key": "last thing you need|morgan wallen",
+    "prev": 6
+   },
+   {
     "rank": 8,
     "title": "Let It Snow! Let It Snow! Let It Snow!",
     "artist": "Dean Martin",
     "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
     "key": "let it snow! let it snow! let it snow!|dean martin",
-    "prev": null
+    "prev": 8
    },
    {
     "rank": 9,
+    "title": "It's the Most Wonderful Time of the Year",
+    "artist": "Andy Williams",
+    "url": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594",
+    "key": "it's the most wonderful time of the year|andy williams",
+    "prev": null
+   },
+   {
+    "rank": 10,
     "title": "Been By Now",
     "artist": "Morgan Wallen",
     "url": "https://music.apple.com/us/album/been-by-now/6792676858?i=6792676860",
     "key": "been by now|morgan wallen",
     "prev": 9
-   },
-   {
-    "rank": 10,
-    "title": "BbY WOW",
-    "artist": "KAROL G, Judeline & rusowsky",
-    "url": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754",
-    "key": "bby wow|karol g, judeline & rusowsky",
-    "prev": 8
    }
   ]
  },
