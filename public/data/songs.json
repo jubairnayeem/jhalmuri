@@ -1,8 +1,89 @@
 {
- "updatedAt": "2026-12-03T11:21:06.188Z",
+ "updatedAt": "2026-12-04T07:48:49.551Z",
  "english": {
   "source": "Apple Music · most played (US)",
-  "items": []
+  "items": [
+   {
+    "rank": 1,
+    "title": "All I Want for Christmas Is You",
+    "artist": "Mariah Carey",
+    "url": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803",
+    "key": "all i want for christmas is you|mariah carey",
+    "prev": null
+   },
+   {
+    "rank": 2,
+    "title": "Choosin' Texas",
+    "artist": "Ella Langley",
+    "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
+    "key": "choosin' texas|ella langley",
+    "prev": null
+   },
+   {
+    "rank": 3,
+    "title": "Jingle Bell Rock",
+    "artist": "Bobby Helms",
+    "url": "https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132",
+    "key": "jingle bell rock|bobby helms",
+    "prev": null
+   },
+   {
+    "rank": 4,
+    "title": "Underneath the Tree",
+    "artist": "Kelly Clarkson",
+    "url": "https://music.apple.com/us/album/underneath-the-tree/1537216364?i=1537216368",
+    "key": "underneath the tree|kelly clarkson",
+    "prev": null
+   },
+   {
+    "rank": 5,
+    "title": "Janice STFU",
+    "artist": "Drake",
+    "url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596",
+    "key": "janice stfu|drake",
+    "prev": null
+   },
+   {
+    "rank": 6,
+    "title": "Sleigh Ride",
+    "artist": "The Ronettes",
+    "url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282",
+    "key": "sleigh ride|the ronettes",
+    "prev": null
+   },
+   {
+    "rank": 7,
+    "title": "Rockin' Around the Christmas Tree (Single)",
+    "artist": "Brenda Lee",
+    "url": "https://music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015",
+    "key": "rockin' around the christmas tree (single)|brenda lee",
+    "prev": null
+   },
+   {
+    "rank": 8,
+    "title": "Last Thing You Need",
+    "artist": "Morgan Wallen",
+    "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
+    "key": "last thing you need|morgan wallen",
+    "prev": null
+   },
+   {
+    "rank": 9,
+    "title": "BbY WOW",
+    "artist": "KAROL G, Judeline & rusowsky",
+    "url": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754",
+    "key": "bby wow|karol g, judeline & rusowsky",
+    "prev": null
+   },
+   {
+    "rank": 10,
+    "title": "Last Christmas (Single Version)",
+    "artist": "Wham!",
+    "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
+    "key": "last christmas (single version)|wham!",
+    "prev": null
+   }
+  ]
  },
  "bangla": {
   "source": null,
