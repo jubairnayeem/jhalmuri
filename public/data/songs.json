@@ -1,8 +1,89 @@
 {
- "updatedAt": "2026-12-09T05:35:24.129Z",
+ "updatedAt": "2026-12-10T09:26:31.889Z",
  "english": {
   "source": "Apple Music · most played (US)",
-  "items": []
+  "items": [
+   {
+    "rank": 1,
+    "title": "All I Want for Christmas Is You",
+    "artist": "Mariah Carey",
+    "url": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/1439640317?i=1439640318",
+    "key": "all i want for christmas is you|mariah carey",
+    "prev": null
+   },
+   {
+    "rank": 2,
+    "title": "VOGUE (feat. Tame Impala & FKA twigs)",
+    "artist": "Don Toliver",
+    "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052",
+    "key": "vogue (feat. tame impala & fka twigs)|don toliver",
+    "prev": null
+   },
+   {
+    "rank": 3,
+    "title": "Jingle Bell Rock",
+    "artist": "Bobby Helms",
+    "url": "https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132",
+    "key": "jingle bell rock|bobby helms",
+    "prev": null
+   },
+   {
+    "rank": 4,
+    "title": "Underneath the Tree",
+    "artist": "Kelly Clarkson",
+    "url": "https://music.apple.com/us/album/underneath-the-tree/1537216364?i=1537216368",
+    "key": "underneath the tree|kelly clarkson",
+    "prev": null
+   },
+   {
+    "rank": 5,
+    "title": "MSG (feat. SZA)",
+    "artist": "Don Toliver",
+    "url": "https://music.apple.com/us/album/msg-feat-sza/6842594048?i=6842594061",
+    "key": "msg (feat. sza)|don toliver",
+    "prev": null
+   },
+   {
+    "rank": 6,
+    "title": "CENTERSTAGE",
+    "artist": "Don Toliver",
+    "url": "https://music.apple.com/us/album/centerstage/6842594048?i=6842594051",
+    "key": "centerstage|don toliver",
+    "prev": null
+   },
+   {
+    "rank": 7,
+    "title": "$100,000,000",
+    "artist": "Don Toliver",
+    "url": "https://music.apple.com/us/album/%24100-000-000/6842594048?i=6842594054",
+    "key": "$100,000,000|don toliver",
+    "prev": null
+   },
+   {
+    "rank": 8,
+    "title": "Choosin' Texas",
+    "artist": "Ella Langley",
+    "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
+    "key": "choosin' texas|ella langley",
+    "prev": null
+   },
+   {
+    "rank": 9,
+    "title": "Sleigh Ride",
+    "artist": "The Ronettes",
+    "url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282",
+    "key": "sleigh ride|the ronettes",
+    "prev": null
+   },
+   {
+    "rank": 10,
+    "title": "DONCHELLA",
+    "artist": "Don Toliver",
+    "url": "https://music.apple.com/us/album/donchella/6842594048?i=6842594063",
+    "key": "donchella|don toliver",
+    "prev": null
+   }
+  ]
  },
  "bangla": {
   "source": null,
