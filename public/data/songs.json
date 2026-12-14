@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T02:46:23.062Z",
+ "updatedAt": "2026-12-14T07:42:55.444Z",
  "english": {
   "source": "Apple Music · most played (US)",
   "items": [
@@ -17,7 +17,7 @@
     "artist": "Bobby Helms",
     "url": "https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132",
     "key": "jingle bell rock|bobby helms",
-    "prev": 3
+    "prev": 2
    },
    {
     "rank": 3,
@@ -25,7 +25,7 @@
     "artist": "Kelly Clarkson",
     "url": "https://music.apple.com/us/album/underneath-the-tree/1537216364?i=1537216368",
     "key": "underneath the tree|kelly clarkson",
-    "prev": 4
+    "prev": 3
    },
    {
     "rank": 4,
@@ -33,7 +33,7 @@
     "artist": "The Ronettes",
     "url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282",
     "key": "sleigh ride|the ronettes",
-    "prev": 7
+    "prev": 4
    },
    {
     "rank": 5,
@@ -41,46 +41,46 @@
     "artist": "Brenda Lee",
     "url": "https://music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015",
     "key": "rockin' around the christmas tree (single)|brenda lee",
-    "prev": 9
+    "prev": 5
    },
    {
     "rank": 6,
-    "title": "VOGUE (feat. Tame Impala & FKA twigs)",
-    "artist": "Don Toliver",
-    "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052",
-    "key": "vogue (feat. tame impala & fka twigs)|don toliver",
-    "prev": 2
-   },
-   {
-    "rank": 7,
     "title": "The Christmas Song (Merry Christmas to You)",
     "artist": "Nat \"King\" Cole",
     "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
     "key": "the christmas song (merry christmas to you)|nat \"king\" cole",
-    "prev": null
+    "prev": 7
    },
    {
-    "rank": 8,
+    "rank": 7,
     "title": "Rudolph the Red-Nosed Reindeer",
     "artist": "Gene Autry",
     "url": "https://music.apple.com/us/album/rudolph-the-red-nosed-reindeer/200299213?i=200299291",
     "key": "rudolph the red-nosed reindeer|gene autry",
-    "prev": null
+    "prev": 8
    },
    {
-    "rank": 9,
-    "title": "Choosin' Texas",
-    "artist": "Ella Langley",
-    "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
-    "key": "choosin' texas|ella langley",
-    "prev": 6
-   },
-   {
-    "rank": 10,
+    "rank": 8,
     "title": "Let It Snow! Let It Snow! Let It Snow!",
     "artist": "Dean Martin",
     "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
     "key": "let it snow! let it snow! let it snow!|dean martin",
+    "prev": 10
+   },
+   {
+    "rank": 9,
+    "title": "It's the Most Wonderful Time of the Year",
+    "artist": "Andy Williams",
+    "url": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594",
+    "key": "it's the most wonderful time of the year|andy williams",
+    "prev": null
+   },
+   {
+    "rank": 10,
+    "title": "Like It's Christmas",
+    "artist": "Jonas Brothers",
+    "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
+    "key": "like it's christmas|jonas brothers",
     "prev": null
    }
   ]
