@@ -1,6 +1,6 @@
 {
- "at": "2026-12-16T12:16:56.207Z",
- "collected": 2049,
+ "at": "2026-12-16T21:39:32.564Z",
+ "collected": 1930,
  "picked": 14,
  "batchesOk": 0,
  "error": "Claude API 400: Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits."
