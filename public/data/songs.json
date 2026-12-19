@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T19:41:07.844Z",
+ "updatedAt": "2026-12-19T15:49:38.780Z",
  "english": {
   "source": "Apple Music · most played (US)",
   "items": [
@@ -45,27 +45,27 @@
    },
    {
     "rank": 6,
-    "title": "The Christmas Song (Merry Christmas to You)",
-    "artist": "Nat \"King\" Cole",
-    "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
-    "key": "the christmas song (merry christmas to you)|nat \"king\" cole",
-    "prev": 7
-   },
-   {
-    "rank": 7,
     "title": "Rudolph the Red-Nosed Reindeer",
     "artist": "Gene Autry",
     "url": "https://music.apple.com/us/album/rudolph-the-red-nosed-reindeer/200299213?i=200299291",
     "key": "rudolph the red-nosed reindeer|gene autry",
+    "prev": 7
+   },
+   {
+    "rank": 7,
+    "title": "The Christmas Song (Merry Christmas to You)",
+    "artist": "Nat \"King\" Cole",
+    "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
+    "key": "the christmas song (merry christmas to you)|nat \"king\" cole",
     "prev": 6
    },
    {
     "rank": 8,
-    "title": "VOGUE (feat. Tame Impala & FKA twigs)",
-    "artist": "Don Toliver",
-    "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052",
-    "key": "vogue (feat. tame impala & fka twigs)|don toliver",
-    "prev": 8
+    "title": "Let It Snow! Let It Snow! Let It Snow!",
+    "artist": "Dean Martin",
+    "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
+    "key": "let it snow! let it snow! let it snow!|dean martin",
+    "prev": null
    },
    {
     "rank": 9,
@@ -73,7 +73,7 @@
     "artist": "Andy Williams",
     "url": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594",
     "key": "it's the most wonderful time of the year|andy williams",
-    "prev": 10
+    "prev": 9
    },
    {
     "rank": 10,
@@ -81,7 +81,7 @@
     "artist": "Wham!",
     "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
     "key": "last christmas (single version)|wham!",
-    "prev": null
+    "prev": 10
    }
   ]
  },
