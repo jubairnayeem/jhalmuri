@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T15:49:38.780Z",
+ "updatedAt": "2026-12-20T14:22:38.061Z",
  "english": {
   "source": "Apple Music · most played (US)",
   "items": [
@@ -49,7 +49,7 @@
     "artist": "Gene Autry",
     "url": "https://music.apple.com/us/album/rudolph-the-red-nosed-reindeer/200299213?i=200299291",
     "key": "rudolph the red-nosed reindeer|gene autry",
-    "prev": 7
+    "prev": 6
    },
    {
     "rank": 7,
@@ -57,7 +57,7 @@
     "artist": "Nat \"King\" Cole",
     "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
     "key": "the christmas song (merry christmas to you)|nat \"king\" cole",
-    "prev": 6
+    "prev": 7
    },
    {
     "rank": 8,
@@ -65,7 +65,7 @@
     "artist": "Dean Martin",
     "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
     "key": "let it snow! let it snow! let it snow!|dean martin",
-    "prev": null
+    "prev": 8
    },
    {
     "rank": 9,
@@ -77,11 +77,11 @@
    },
    {
     "rank": 10,
-    "title": "Last Christmas (Single Version)",
-    "artist": "Wham!",
-    "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
-    "key": "last christmas (single version)|wham!",
-    "prev": 10
+    "title": "Like It's Christmas",
+    "artist": "Jonas Brothers",
+    "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
+    "key": "like it's christmas|jonas brothers",
+    "prev": null
    }
   ]
  },
