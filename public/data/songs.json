@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T14:50:47.039Z",
+ "updatedAt": "2026-12-24T16:22:35.166Z",
  "english": {
   "source": "Apple Music · most played (US)",
   "items": [
@@ -65,7 +65,7 @@
     "artist": "Andy Williams",
     "url": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594",
     "key": "it's the most wonderful time of the year|andy williams",
-    "prev": 9
+    "prev": 8
    },
    {
     "rank": 9,
@@ -73,7 +73,7 @@
     "artist": "Dean Martin",
     "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
     "key": "let it snow! let it snow! let it snow!|dean martin",
-    "prev": 8
+    "prev": 9
    },
    {
     "rank": 10,
@@ -81,7 +81,7 @@
     "artist": "Wham!",
     "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
     "key": "last christmas (single version)|wham!",
-    "prev": null
+    "prev": 10
    }
   ]
  },
