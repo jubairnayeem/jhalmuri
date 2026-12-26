@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T17:38:51.176Z",
+ "updatedAt": "2026-12-26T16:15:33.394Z",
  "english": {
   "source": "Apple Music · most played (US)",
   "items": [
@@ -33,7 +33,7 @@
     "artist": "Brenda Lee",
     "url": "https://music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015",
     "key": "rockin' around the christmas tree (single)|brenda lee",
-    "prev": 5
+    "prev": 4
    },
    {
     "rank": 5,
@@ -41,7 +41,7 @@
     "artist": "Andy Williams",
     "url": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594",
     "key": "it's the most wonderful time of the year|andy williams",
-    "prev": 8
+    "prev": 5
    },
    {
     "rank": 6,
@@ -49,7 +49,7 @@
     "artist": "The Ronettes",
     "url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282",
     "key": "sleigh ride|the ronettes",
-    "prev": 4
+    "prev": 6
    },
    {
     "rank": 7,
@@ -61,19 +61,19 @@
    },
    {
     "rank": 8,
-    "title": "Let It Snow! Let It Snow! Let It Snow!",
-    "artist": "Dean Martin",
-    "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
-    "key": "let it snow! let it snow! let it snow!|dean martin",
-    "prev": 9
-   },
-   {
-    "rank": 9,
     "title": "Rudolph the Red-Nosed Reindeer",
     "artist": "Gene Autry",
     "url": "https://music.apple.com/us/album/rudolph-the-red-nosed-reindeer/200299213?i=200299291",
     "key": "rudolph the red-nosed reindeer|gene autry",
-    "prev": 6
+    "prev": 9
+   },
+   {
+    "rank": 9,
+    "title": "Let It Snow! Let It Snow! Let It Snow!",
+    "artist": "Dean Martin",
+    "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
+    "key": "let it snow! let it snow! let it snow!|dean martin",
+    "prev": 8
    },
    {
     "rank": 10,
@@ -81,7 +81,7 @@
     "artist": "Burl Ives",
     "url": "https://music.apple.com/us/album/a-holly-jolly-christmas-single-version/1444213347?i=1444213351",
     "key": "a holly jolly christmas (single version)|burl ives",
-    "prev": null
+    "prev": 10
    }
   ]
  },
