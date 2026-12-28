@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T14:26:56.991Z",
+ "updatedAt": "2026-12-28T16:21:12.157Z",
  "english": {
   "source": "Apple Music · most played (US)",
   "items": [
@@ -13,6 +13,62 @@
    },
    {
     "rank": 2,
+    "title": "Choosin' Texas",
+    "artist": "Ella Langley",
+    "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
+    "key": "choosin' texas|ella langley",
+    "prev": 10
+   },
+   {
+    "rank": 3,
+    "title": "In A Minute",
+    "artist": "Lil Baby",
+    "url": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330",
+    "key": "in a minute|lil baby",
+    "prev": null
+   },
+   {
+    "rank": 4,
+    "title": "Janice STFU",
+    "artist": "Drake",
+    "url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596",
+    "key": "janice stfu|drake",
+    "prev": null
+   },
+   {
+    "rank": 5,
+    "title": "Freestyle",
+    "artist": "Lil Baby",
+    "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293",
+    "key": "freestyle|lil baby",
+    "prev": null
+   },
+   {
+    "rank": 6,
+    "title": "VOGUE (feat. Tame Impala & FKA twigs)",
+    "artist": "Don Toliver",
+    "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052",
+    "key": "vogue (feat. tame impala & fka twigs)|don toliver",
+    "prev": null
+   },
+   {
+    "rank": 7,
+    "title": "WAIT FOR U (feat. Drake & Tems)",
+    "artist": "Future",
+    "url": "https://music.apple.com/us/album/wait-for-u-feat-drake-tems/1621119097?i=1621119447",
+    "key": "wait for u (feat. drake & tems)|future",
+    "prev": null
+   },
+   {
+    "rank": 8,
+    "title": "the cure",
+    "artist": "Olivia Rodrigo",
+    "url": "https://music.apple.com/us/album/the-cure/1889992111?i=1889992123",
+    "key": "the cure|olivia rodrigo",
+    "prev": null
+   },
+   {
+    "rank": 9,
     "title": "Jingle Bell Rock",
     "artist": "Bobby Helms",
     "url": "https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132",
@@ -20,67 +76,11 @@
     "prev": 2
    },
    {
-    "rank": 3,
-    "title": "Underneath the Tree",
-    "artist": "Kelly Clarkson",
-    "url": "https://music.apple.com/us/album/underneath-the-tree/1537216364?i=1537216368",
-    "key": "underneath the tree|kelly clarkson",
-    "prev": 3
-   },
-   {
-    "rank": 4,
-    "title": "It's the Most Wonderful Time of the Year",
-    "artist": "Andy Williams",
-    "url": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594",
-    "key": "it's the most wonderful time of the year|andy williams",
-    "prev": 5
-   },
-   {
-    "rank": 5,
-    "title": "Rockin' Around the Christmas Tree (Single)",
-    "artist": "Brenda Lee",
-    "url": "https://music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015",
-    "key": "rockin' around the christmas tree (single)|brenda lee",
-    "prev": 4
-   },
-   {
-    "rank": 6,
-    "title": "Sleigh Ride",
-    "artist": "The Ronettes",
-    "url": "https://music.apple.com/us/album/sleigh-ride/336036941?i=336037282",
-    "key": "sleigh ride|the ronettes",
-    "prev": 6
-   },
-   {
-    "rank": 7,
-    "title": "The Christmas Song (Merry Christmas to You)",
-    "artist": "Nat \"King\" Cole",
-    "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
-    "key": "the christmas song (merry christmas to you)|nat \"king\" cole",
-    "prev": 7
-   },
-   {
-    "rank": 8,
-    "title": "Santa Tell Me",
-    "artist": "Ariana Grande",
-    "url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
-    "key": "santa tell me|ariana grande",
-    "prev": null
-   },
-   {
-    "rank": 9,
-    "title": "Rudolph the Red-Nosed Reindeer",
-    "artist": "Gene Autry",
-    "url": "https://music.apple.com/us/album/rudolph-the-red-nosed-reindeer/200299213?i=200299291",
-    "key": "rudolph the red-nosed reindeer|gene autry",
-    "prev": 8
-   },
-   {
     "rank": 10,
-    "title": "Choosin' Texas",
-    "artist": "Ella Langley",
-    "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
-    "key": "choosin' texas|ella langley",
+    "title": "BbY WOW",
+    "artist": "KAROL G, Judeline & rusowsky",
+    "url": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754",
+    "key": "bby wow|karol g, judeline & rusowsky",
     "prev": null
    }
   ]
