@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T14:04:57.622Z",
+ "updatedAt": "2026-12-31T17:50:20.097Z",
  "english": {
   "source": "Apple Music · most played (US)",
   "items": [
@@ -17,7 +17,7 @@
     "artist": "Drake",
     "url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596",
     "key": "janice stfu|drake",
-    "prev": 3
+    "prev": 2
    },
    {
     "rank": 3,
@@ -25,7 +25,7 @@
     "artist": "Lil Baby",
     "url": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330",
     "key": "in a minute|lil baby",
-    "prev": 2
+    "prev": 3
    },
    {
     "rank": 4,
@@ -37,11 +37,11 @@
    },
    {
     "rank": 5,
-    "title": "VOGUE (feat. Tame Impala & FKA twigs)",
-    "artist": "Don Toliver",
-    "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052",
-    "key": "vogue (feat. tame impala & fka twigs)|don toliver",
-    "prev": 5
+    "title": "BbY WOW",
+    "artist": "KAROL G, Judeline & rusowsky",
+    "url": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754",
+    "key": "bby wow|karol g, judeline & rusowsky",
+    "prev": null
    },
    {
     "rank": 6,
@@ -49,15 +49,15 @@
     "artist": "Morgan Wallen",
     "url": "https://music.apple.com/us/album/been-by-now/6792676858?i=6792676860",
     "key": "been by now|morgan wallen",
-    "prev": 7
+    "prev": 6
    },
    {
     "rank": 7,
-    "title": "the cure",
-    "artist": "Olivia Rodrigo",
-    "url": "https://music.apple.com/us/album/the-cure/1889992111?i=1889992123",
-    "key": "the cure|olivia rodrigo",
-    "prev": 6
+    "title": "Best I Ever Had",
+    "artist": "Drake",
+    "url": "https://music.apple.com/us/album/best-i-ever-had/1452017773?i=1452017954",
+    "key": "best i ever had|drake",
+    "prev": 10
    },
    {
     "rank": 8,
@@ -69,18 +69,18 @@
    },
    {
     "rank": 9,
-    "title": "Last Thing You Need",
-    "artist": "Morgan Wallen",
-    "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
-    "key": "last thing you need|morgan wallen",
-    "prev": 9
+    "title": "VOGUE (feat. Tame Impala & FKA twigs)",
+    "artist": "Don Toliver",
+    "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052",
+    "key": "vogue (feat. tame impala & fka twigs)|don toliver",
+    "prev": 5
    },
    {
     "rank": 10,
-    "title": "Best I Ever Had",
-    "artist": "Drake",
-    "url": "https://music.apple.com/us/album/best-i-ever-had/1452017773?i=1452017954",
-    "key": "best i ever had|drake",
+    "title": "LIKE ME (feat. 42 Dugg & Lil Baby)",
+    "artist": "Future",
+    "url": "https://music.apple.com/us/album/like-me-feat-42-dugg-lil-baby/1621803882?i=1621803969",
+    "key": "like me (feat. 42 dugg & lil baby)|future",
     "prev": null
    }
   ]
