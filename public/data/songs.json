@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T17:50:20.097Z",
+ "updatedAt": "2027-01-01T15:44:53.522Z",
  "english": {
   "source": "Apple Music · most played (US)",
   "items": [
@@ -21,14 +21,22 @@
    },
    {
     "rank": 3,
-    "title": "In A Minute",
-    "artist": "Lil Baby",
-    "url": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330",
-    "key": "in a minute|lil baby",
-    "prev": 3
+    "title": "BbY WOW",
+    "artist": "KAROL G, Judeline & rusowsky",
+    "url": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754",
+    "key": "bby wow|karol g, judeline & rusowsky",
+    "prev": 5
    },
    {
     "rank": 4,
+    "title": "VOGUE (feat. Tame Impala & FKA twigs)",
+    "artist": "Don Toliver",
+    "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052",
+    "key": "vogue (feat. tame impala & fka twigs)|don toliver",
+    "prev": 9
+   },
+   {
+    "rank": 5,
     "title": "Freestyle",
     "artist": "Lil Baby",
     "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293",
@@ -36,20 +44,12 @@
     "prev": 4
    },
    {
-    "rank": 5,
-    "title": "BbY WOW",
-    "artist": "KAROL G, Judeline & rusowsky",
-    "url": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754",
-    "key": "bby wow|karol g, judeline & rusowsky",
-    "prev": null
-   },
-   {
     "rank": 6,
-    "title": "Been By Now",
-    "artist": "Morgan Wallen",
-    "url": "https://music.apple.com/us/album/been-by-now/6792676858?i=6792676860",
-    "key": "been by now|morgan wallen",
-    "prev": 6
+    "title": "In A Minute",
+    "artist": "Lil Baby",
+    "url": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330",
+    "key": "in a minute|lil baby",
+    "prev": 3
    },
    {
     "rank": 7,
@@ -57,10 +57,18 @@
     "artist": "Drake",
     "url": "https://music.apple.com/us/album/best-i-ever-had/1452017773?i=1452017954",
     "key": "best i ever had|drake",
-    "prev": 10
+    "prev": 7
    },
    {
     "rank": 8,
+    "title": "LIKE ME (feat. 42 Dugg & Lil Baby)",
+    "artist": "Future",
+    "url": "https://music.apple.com/us/album/like-me-feat-42-dugg-lil-baby/1621803882?i=1621803969",
+    "key": "like me (feat. 42 dugg & lil baby)|future",
+    "prev": 10
+   },
+   {
+    "rank": 9,
     "title": "WAIT FOR U (feat. Drake & Tems)",
     "artist": "Future",
     "url": "https://music.apple.com/us/album/wait-for-u-feat-drake-tems/1621119097?i=1621119447",
@@ -68,20 +76,12 @@
     "prev": 8
    },
    {
-    "rank": 9,
-    "title": "VOGUE (feat. Tame Impala & FKA twigs)",
-    "artist": "Don Toliver",
-    "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052",
-    "key": "vogue (feat. tame impala & fka twigs)|don toliver",
-    "prev": 5
-   },
-   {
     "rank": 10,
-    "title": "LIKE ME (feat. 42 Dugg & Lil Baby)",
-    "artist": "Future",
-    "url": "https://music.apple.com/us/album/like-me-feat-42-dugg-lil-baby/1621803882?i=1621803969",
-    "key": "like me (feat. 42 dugg & lil baby)|future",
-    "prev": null
+    "title": "Been By Now",
+    "artist": "Morgan Wallen",
+    "url": "https://music.apple.com/us/album/been-by-now/6792676858?i=6792676860",
+    "key": "been by now|morgan wallen",
+    "prev": 6
    }
   ]
  },
